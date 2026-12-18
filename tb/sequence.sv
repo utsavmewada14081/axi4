@@ -1,8 +1,8 @@
-class axi_sequence extends uvm_sequence #(axi_transaction);
-`uvm_object_utils(axi_sequence)
-`uvm_declare_p_sequencer(axi_virtual_sequencer)
+class axi4_sequence extends uvm_sequence #(axi4_transaction);
+`uvm_object_utils(axi4_sequence)
+`uvm_declare_p_sequencer(axi4_virtual_sequencer)
 
-function new(string name = "axi_sequence");
+function new(string name = "axi4_sequence");
 super.new(name);
 endfunction
 
@@ -17,8 +17,8 @@ endtask
 virtual task body();
 fork
     repeat(100) begin
-        axi_transaction wr_tr;
-        wr_tr = axi_transaction::type_id::create("wr_tr");
+        axi4_transaction wr_tr;
+        wr_tr = axi4_transaction::type_id::create("wr_tr");
         assert(wr_tr.randomize()) else begin
         `uvm_error(get_type_name, "Randomization failed")
         end
@@ -27,8 +27,8 @@ fork
         finish_item(wr_tr);
     end
     repeat(100) begin
-        axi_transaction rd_tr;
-        rd_tr = axi_transaction::type_id::create("rd_tr");
+        axi4_transaction rd_tr;
+        rd_tr = axi4_transaction::type_id::create("rd_tr");
         assert(rd_tr.randomize()) else begin
             `uvm_error(get_type_name, "Randomization failed")
         end
@@ -49,15 +49,15 @@ endclass
 
 class read_after_write_seq extends uvm_sequence;
   `uvm_object_utils(read_after_write_seq)
-  `uvm_declare_p_sequencer(axi_virtual_sequencer) // Replace with your actual p_sequencer type
+  `uvm_declare_p_sequencer(axi4_virtual_sequencer) // Replace with your actual p_sequencer type
 
   function new(string name = "read_after_write_seq");
     super.new(name);
   endfunction
 
   virtual task body();
-    axi_transaction wr_tr;
-    axi_transaction rd_tr;
+    axi4_transaction wr_tr;
+    axi4_transaction rd_tr;
 
     // Loop to test multiple random configurations
     repeat (200) begin
@@ -65,15 +65,16 @@ class read_after_write_seq extends uvm_sequence;
       // --------------------------------------------------------
       // 1. Execute the Write Transaction
       // --------------------------------------------------------
-      wr_tr = axi_transaction::type_id::create("wr_tr");
+      wr_tr = axi4_transaction::type_id::create("wr_tr");
       
       start_item(wr_tr, -1, p_sequencer.wr_sequencer);
       
-      assert(wr_tr.randomize()/* with {
+      assert(wr_tr.randomize() /*with {
         wr_tr.inject_violation == VIOL_NONE; // Ensure no violation is injected for the write
       }*/
       with{
-        wr_tr.dir == AXI4_WRITE; // Ensure the direction is set to WRITE
+        wr_tr.dir == AXI4_WRITE;
+        //wr_tr.inject_violation == VIOL_NONE; // Ensure the direction is set to WRITE and no violation is injected
       }) else begin
         `uvm_error(get_type_name(), "Write transaction randomization failed")
       end
@@ -87,21 +88,22 @@ class read_after_write_seq extends uvm_sequence;
       // --------------------------------------------------------
       // 2. Execute the Read Transaction (Constrained to match)
       // --------------------------------------------------------
-      rd_tr = axi_transaction::type_id::create("rd_tr");
+      rd_tr = axi4_transaction::type_id::create("rd_tr");
       
       start_item(rd_tr, -1, p_sequencer.rd_sequencer);
       
       // The 'with' block forces the randomizer to match the write's variables
-      assert (rd_tr.randomize() /*with {
-        rd_tr.inject_violation == VIOL_NONE; // Ensure no violation is injected for the read
+      assert (rd_tr.randomize() with {
+        //rd_tr.inject_violation == VIOL_NONE; // Ensure no violation is injected for the read
         addr  == wr_tr.addr;
         len   == wr_tr.len;
         size  == wr_tr.size;
         burst == wr_tr.burst;
-      }*/
+        rd_tr.dir == AXI4_READ; // Ensure the direction is set to READ and no violation is injected
+      }/*
       with{
-        rd_tr.dir == AXI4_READ; // Ensure the direction is set to READ
-      }) else begin
+        rd_tr.dir == AXI4_READ; // Ensure the direction is set to READ and no violation is injected
+      }*/) else begin
         `uvm_error(get_type_name(), "Read inline constraint failed")
       end
       

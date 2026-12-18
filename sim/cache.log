@@ -1,0 +1,136 @@
+# Saving coverage database on exit...
+# End time: 23:51:05 on Dec 13,2026, Elapsed time: 0:02:05
+# Errors: 1, Warnings: 5
+# ** Error (suppressible): (vsim-16036) -assertcover option is now deprecated and will be removed from future releases. Please refer to verror output for more details.
+# vsim axi4_tb_opt -c "+UVM_TESTNAME=axi4_cache_test" -coverage -assertcover -do "coverage save -onexit cache.ucdb; run -all" -l cache.log 
+# Start time: 23:51:05 on Dec 13,2026
+# Loading sv_std.std
+# Loading work.axi4_if(fast)
+# Loading work.axi4_attr_pkg(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.axi4_pkg(fast)
+# Loading work.axi4_attr_pkg_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.axi4_tb_top_no_dut(fast)
+# Loading work.axi4_if(fast__2)
+# Loading work.axi4_assertions(fast)
+# ** Warning: (vsim-8441) Clocking block output vif.slv_cb.bresp is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /axi4_pkg File: ../tb/axi4_slave_driver.sv Line: 197
+# ** Warning: (vsim-8441) Clocking block output vif.drv_cb.rready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /axi4_pkg::axi4_driver File: ../tb/axi4_driver.sv Line: 152
+# Loading C:/questasim64_2024.1/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# coverage save -onexit cache.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test axi4_cache_test...
+# ** Warning: (vsim-7055) ../tb/axi4_transaction.sv(235): Zero-length range detected in a constraint. Low-bound and high-bound may be reversed.
+# 
+#    Time: 0 ns  Iteration: 52  Process: /uvm_pkg::uvm_sequence_base::start/#FORK#294_7ff4f6368d8 File: ../tb/sequences/axi4_attr_seq.sv Line: 88
+# ** Warning: (vsim-7055) ../tb/axi4_transaction.sv(222): Zero-length range detected in a constraint. Low-bound and high-bound may be reversed.
+# 
+#    Time: 0 ns  Iteration: 52  Process: /uvm_pkg::uvm_sequence_base::start/#FORK#294_7ff4f6368d8 File: ../tb/sequences/axi4_attr_seq.sv Line: 88
+# UVM_INFO ../tb/axi4_driver.sv(44) @ 45: uvm_test_top.env.m_agent.m_driver [axi4_driver] [DRV]: Reset Done
+# UVM_INFO ../tb/axi4_slave_driver.sv(101) @ 45: uvm_test_top.env.slave_agent.driver [SLVDRV] reset done, starting responders
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 75: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 375: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 385: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: 71267ec0, WDATA: 15869361723573070340 3490721030992999794 18446710547262625419 4551772513558574236 933736601142392251 12027023961696677134 12401161561530557213 18446518139048271148 5608595275498855829 18446514800275453499, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 415: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 725: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: 71267ec0, RDATA: 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020 18446518100381343020, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 1305: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 1315: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: dc1c0c28, WDATA: 1095216660735 2817063388300350800 18446538424265831573 18279907995062989073 9513688476742023016 17264566097898644394 16174008132015166811 18446512874172883509 18165560806125453572 18374686483949813760 7837323672751100287 18446697576738779261 18446683866047000809 0 18374686483949813760, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 1335: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 1815: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: dc1c0c28, RDATA: 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016 18374686483959382016, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 2245: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 2255: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: 8da760f8, WDATA: 18446672343611160251 281474976710655 7757323540845686883 18446672754406653129 8740183703851663171 9841762780605527002 281474976710655 18446576341193344957 4977130891144065911 18446723593936024312 10014516363853182772 18446617510128825241, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 2295: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 2725: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: 8da760f8, RDATA: 209744744101563 16776960 726048768000 18374686482590923977 21213979141504835 41929991447327488 281470698455040 71889861521721088 4014207863 18446463009674015232 10014316721425233664 18374840411802828800, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 3275: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 3285: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: 25d32fe8, WDATA: 15276703870249205883 760265523105972892 18446607280043229522 4676475057171711657 5690313532762521385 18374686483949813760 3554902443723223490 2482416036959407335 6148914691236517205 18446651657783938397 1614122968895628354 11348106833983311979 18446549390522288158 8565206798575109208 1095216660735 7698636288591194532, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 3315: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 3865: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: 25d32fe8, RDATA: 0 385875968 144680268333056 4676425263070838784 32512 0 0 2449958197289549824 21845 0 313532612608 11313042263954685952 34846 4026531840 1095216660480 0, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 3995: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 4005: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: 341777f8, WDATA: 9779825630400067151 13920327485358964113 18446733036945623424 4265811881679977168, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 4005: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 4145: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: 341777f8, RDATA: 4259840 13920327381039448064 1291864448 335007449088, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 4305: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 4315: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: ac642920, WDATA: 18446610569277572413 16199012172505847877 11863179085874196352 3271759390547722069, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 4325: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 4465: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: ac642920, RDATA: 61 0 0 0, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 4915: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 4925: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: 4f9b5a30, WDATA: 8391595395775743547 0 18405597628708528574 16573793754756485859 18446513628775662308 10247408861370213954 18374686483949813760 18446547772123714588 13766128747463534113 6148914691236517205 18446703573921540036 281474976710655 18446577984103919892 15218245954260224222 18446695015038296551, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 4945: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 5405: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: 4f9b5a30, RDATA: 17979 0 190 16573512276745650176 9634020 10247408788453720064 0 71861288262696960 14352384 365072220160 1753546948 0 0 19859928776704 2734727424, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 5865: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 5875: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: b92686e8, WDATA: 18446665465218700115 6238018315153238916 18446486326965108747 15456706387071186029 13297620334179561395 1095216660735 9085550591283515831 5709217873480707772 18446645144445096103 18446579888265303518 281474976710655 18446601752728572493 1814953978440091506 18446692859378088855 18446658426826459030 281474976710655, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 5905: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 6375: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: b92686e8, RDATA: 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 6535: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 6545: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: e6918e58, WDATA: 3947241012776577823 6148914691236517205 16667702775353823426, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 6565: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 6675: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: e6918e58, RDATA: 21760 21760 21760, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(198) @ 7175: uvm_test_top.env.slave_agent.driver [SLVDRV] write complete, issuing BRESP=00
+# UVM_INFO ../tb/axi4_monitor.sv(107) @ 7185: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Write Tx -> AWADDR: be226a40, WDATA: 18446717603676490110 18446494142311721891 18446721086228218043 18446656350681492196 0 18446558288293390867 18439382260191557622 18446643590198662007 10875442329879636481 18446586934162665214 18446474161383172909 0 18446617389801343534 18374686483949813760 6148914691236517205 339448589111701667, BRESP: AXI4_OKAY, VIOLATION: VIOL_NONE, PIN_VIOLATION: VIOL_NONE
+# UVM_INFO ../tb/axi4_slave_driver.sv(133) @ 7195: uvm_test_top.env.slave_agent.driver [SLVDRV] waiting for AWVALID
+# Read Data first transaction
+# UVM_INFO ../tb/axi4_monitor.sv(150) @ 7735: uvm_test_top.env.m_agent.m_monitor [axi4_monitor] [MON]: Read Tx -> ARADDR: be226a40, RDATA: 0 27392 5701632 1677721600 0 0 0 18374686479671623680 0 0 11141120 0 858993459200 0 23925373020405760 288230376151711744, RRESP: AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY AXI4_OKAY, VIOLATION: VIOL_NONE
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 7825: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../tb/axi4_coverage.sv(297) @ 7825: uvm_test_top.env.coverage [COV] cg_core=72.92% cg_corner=50.00% cg_negative=10.00%
+# UVM_INFO ../tb/axi4_scoreboard.sv(121) @ 7825: uvm_test_top.env.m_scoreboard [SB] writes=10 reads=10 data_mismatches=0 responses_checked=121 response_mismatches=0
+# UVM_INFO ../tb/axi4_slave_driver.sv(278) @ 7825: uvm_test_top.env.slave_agent.driver [SLVDRV] prot_denied=0 excl_loads=0 excl_store_ok=0 excl_store_fail=0 region_mismatches=0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   50
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COV]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [SLVDRV]    23
+# [TEST_DONE]     1
+# [axi4_driver]     1
+# [axi4_monitor]    20
+# ** Note: $finish    : C:/questasim64_2024.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 7825 ns  Iteration: 54  Instance: /axi4_tb_top_no_dut
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2024.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+vcover report -details -cvg cache.ucdb > cache_functional.txt
+vcover report -assert -details cache.ucdb > cache_assertions.txt
+vsim axi4_tb_opt -c +UVM_TESTNAME=axi4_prot_test -coverage -assertcover \-do "coverage save -onexit prot.ucdb; run -all" -l prot.log

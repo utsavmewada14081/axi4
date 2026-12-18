@@ -1,0 +1,2 @@
+var g_data = ["","../tb/axi_if.sv","../tb/axi_pkg.sv","verilog_src/uvm-1.1d/src/base/uvm_registry.svh","verilog_src/uvm-1.1d/src/comps/uvm_driver.svh","../tb/driver.sv","../tb/sequence.sv","verilog_src/uvm-1.1d/src/seq/uvm_sequence.svh","../tb/virtual_sequencer.sv","../tb/coverage.sv","../tb/transaction.sv","../tb/axi_config.sv","../tb/monitor.sv","../tb/scoreboard.sv","../tb/agent.sv","../tb/slave_driver.sv","../tb/slave_agent.sv","../tb/environment.sv","../tb/test.sv","../tb/axi_tb_top.sv","../tb/assertions.sv"];
+processSrcNamesData(g_data);

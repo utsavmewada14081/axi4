@@ -1,0 +1,96 @@
+QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+Start time: 23:25:55 on Dec 13,2026
+vcover report -assert -details backpressure.ucdb 
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /axi4_tb_top_no_dut/u_axi4_checker
+=== Design Unit: work.axi4_assertions
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      11        10         1    90.90%
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/axi4_tb_top_no_dut/u_axi4_checker/a_valid_stable_aw
+                     ../tb/axi4_assertions.sv(19)
+                                                        0          7      11487          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_valid_stable_w
+                     ../tb/axi4_assertions.sv(20)
+                                                        0       6893       4601          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_valid_stable_ar
+                     ../tb/axi4_assertions.sv(21)
+                                                        0          0      11494          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_wrap_len_legal
+                     ../tb/axi4_assertions.sv(28)
+                                                        0         42      11452          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_size_legal
+                     ../tb/axi4_assertions.sv(35)
+                                                        0        100      11394          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_4kb_cross
+                     ../tb/axi4_assertions.sv(43)
+                                                        0         40      11454          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_wlast_correct
+                     ../tb/axi4_assertions.sv(63)
+                                                        0        100      11394          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_x_awvalid
+                     ../tb/axi4_assertions.sv(74)
+                                                        0      11494          0          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_x_wvalid
+                     ../tb/axi4_assertions.sv(76)
+                                                        0      11494          0          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_x_arvalid
+                     ../tb/axi4_assertions.sv(78)
+                                                        0      11494          0          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_awready_eventually
+                     ../tb/axi4_assertions.sv(86)
+                                                        0        107      11387          4      11498          0           - off
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/axi4_tb_top_no_dut/u_axi4_checker/a_valid_stable_aw
+                     ../tb/axi4_assertions.sv(19)
+                                                        0          7      11487          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_valid_stable_w
+                     ../tb/axi4_assertions.sv(20)
+                                                        0       6893       4601          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_valid_stable_ar
+                     ../tb/axi4_assertions.sv(21)
+                                                        0          0      11494          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_wrap_len_legal
+                     ../tb/axi4_assertions.sv(28)
+                                                        0         42      11452          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_size_legal
+                     ../tb/axi4_assertions.sv(35)
+                                                        0        100      11394          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_4kb_cross
+                     ../tb/axi4_assertions.sv(43)
+                                                        0         40      11454          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_wlast_correct
+                     ../tb/axi4_assertions.sv(63)
+                                                        0        100      11394          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_x_awvalid
+                     ../tb/axi4_assertions.sv(74)
+                                                        0      11494          0          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_x_wvalid
+                     ../tb/axi4_assertions.sv(76)
+                                                        0      11494          0          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_no_x_arvalid
+                     ../tb/axi4_assertions.sv(78)
+                                                        0      11494          0          4      11498          0           - off
+/axi4_tb_top_no_dut/u_axi4_checker/a_awready_eventually
+                     ../tb/axi4_assertions.sv(86)
+                                                        0        107      11387          4      11498          0           - off
+
+Total Coverage By Instance (filtered view): 90.90%
+
+End time: 23:25:55 on Dec 13,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,23 +1,23 @@
-class axi_base_test extends uvm_test;
-`uvm_component_utils(axi_base_test)
+class axi4_base_test extends uvm_test;
+`uvm_component_utils(axi4_base_test)
 
-function new(string name="axi_base_test", uvm_component parent);
+function new(string name="axi4_base_test", uvm_component parent);
 super.new(name, parent);
 endfunction
 
-axi_env m_top_env;
-axi_config cfg;
+axi4_env m_top_env;
+axi4_config cfg;
 
 virtual function void build_phase(uvm_phase phase);
 super.build_phase(phase);
-cfg = axi_config::type_id::create("cfg");
-if (!uvm_config_db#(virtual axi_if)::get(this, "", "vif", cfg.vif)) `uvm_fatal("TEST", "virtual axi_if not set")
+cfg = axi4_config::type_id::create("cfg");
+if (!uvm_config_db#(virtual axi4_if)::get(this, "", "vif", cfg.vif)) `uvm_fatal("TEST", "virtual axi4_if not set")
 configure(cfg);
-uvm_config_db#(axi_config)::set(this, "m_top_env", "cfg", cfg);
-m_top_env = axi_env::type_id::create("m_top_env", this);
+uvm_config_db#(axi4_config)::set(this, "m_top_env", "cfg", cfg);
+m_top_env = axi4_env::type_id::create("m_top_env", this);
 endfunction
 
-virtual function void configure(axi_config c);
+virtual function void configure(axi4_config c);
         c.is_active = UVM_ACTIVE;
     endfunction
 

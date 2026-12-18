@@ -1,0 +1,9 @@
+QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+Start time: 23:56:32 on Dec 13,2026
+vcover report -assert -details excl.ucdb 
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+** Error: (vcover-7) Failed to open UCDB file "excl.ucdb" in read mode.
+** Note: (vcover-17388) No matching coverage data found in file 'excl.ucdb'.
+End time: 23:56:32 on Dec 13,2026, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0

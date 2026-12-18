@@ -1,17 +1,32 @@
 QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
-Start time: 14:32:32 on Oct 21,2026
-vlog -reportprogress 300 -mfcu -sv ../tb/axi_tb_top.sv -l compile.log 
-** Note: (vlog-2286) ../tb/axi_tb_top.sv(1): Using implicit +incdir+C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
--- Compiling package axi_tb_top_sv_unit
+Start time: 23:23:45 on Dec 13,2026
+vlog -reportprogress 300 -sv -mfcu -f ../scripts/files_no_dut.f -assertdebug -l compile.log 
+-- Compiling package axi4_attr_pkg
+-- Compiling interface axi4_if
+-- Compiling module axi4_assertions
+-- Importing package axi4_attr_pkg
 -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
--- Importing package axi_pkg
--- Compiling package axi_pkg
-** Warning: ../tb/transaction.sv(164): (vlog-2570) Zero-length range with constant bounds. Low-bound and high-bound may be reversed.
-** Warning: ../tb/transaction.sv(151): (vlog-2570) Zero-length range with constant bounds. Low-bound and high-bound may be reversed.
--- Compiling interface axi_if
--- Compiling module axi_tb_top_no_dut
+-- Compiling package axi4_pkg
+** Note: (vlog-2286) ../tb/axi4_pkg.sv(4): Using implicit +incdir+C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+** Warning: ../tb/axi4_transaction.sv(235): (vlog-2570) Zero-length range with constant bounds. Low-bound and high-bound may be reversed.
+** Warning: ../tb/axi4_transaction.sv(222): (vlog-2570) Zero-length range with constant bounds. Low-bound and high-bound may be reversed.
+-- Compiling package axi4_pkg
+** Warning: ** while parsing file included at ../tb/axi4_tb_top.sv(3)
+** at ../tb/axi4_pkg.sv(1): (vlog-2275) Existing package 'axi4_pkg' at line 1 will be overwritten.
+-- Compiling interface axi4_if
+** Warning: ** while parsing file included at ../tb/axi4_tb_top.sv(5)
+** at ../tb/axi4_if.sv(1): (vlog-2275) Existing interface 'axi4_if' at line 1 will be overwritten.
+-- Compiling package axi4_attr_pkg_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package axi4_pkg
+-- Importing package axi4_attr_pkg
+-- Compiling package axi4_pkg
+** Warning: ../tb/axi4_transaction.sv(235): (vlog-2570) Zero-length range with constant bounds. Low-bound and high-bound may be reversed.
+** Warning: ../tb/axi4_transaction.sv(222): (vlog-2570) Zero-length range with constant bounds. Low-bound and high-bound may be reversed.
+-- Compiling interface axi4_if
+-- Compiling module axi4_tb_top_no_dut
 
 Top level modules:
-	axi_tb_top_no_dut
-End time: 14:32:33 on Oct 21,2026, Elapsed time: 0:00:01
-Errors: 0, Warnings: 2
+	axi4_tb_top_no_dut
+End time: 23:23:46 on Dec 13,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 6

@@ -1,0 +1,1379 @@
+QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+Start time: 23:25:35 on Dec 13,2026
+vcover report -details -cvg backpressure.ucdb 
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /axi4_pkg
+=== Design Unit: work.axi4_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      5        na        na    47.33%
+        Coverpoints/Crosses         30        na        na        na
+            Covergroup Bins        218       132        86    60.55%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /axi4_pkg/axi4_coverage/cg_core                  85.71%        100          -    Uncovered            
+    covered/total bins:                                    56         73          -                      
+    missing/total bins:                                    17         73          -                      
+    % Hit:                                             76.71%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_id                                  100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ids[0]                                          6          1          -    Covered              
+        bin ids[1]                                          6          1          -    Covered              
+        bin ids[2]                                          3          1          -    Covered              
+        bin ids[3]                                          6          1          -    Covered              
+        bin ids[4]                                          6          1          -    Covered              
+        bin ids[5]                                          5          1          -    Covered              
+        bin ids[6]                                         10          1          -    Covered              
+        bin ids[7]                                          2          1          -    Covered              
+        bin ids[8]                                          9          1          -    Covered              
+        bin ids[9]                                          9          1          -    Covered              
+        bin ids[10]                                        11          1          -    Covered              
+        bin ids[11]                                         4          1          -    Covered              
+        bin ids[12]                                         4          1          -    Covered              
+        bin ids[13]                                         6          1          -    Covered              
+        bin ids[14]                                         8          1          -    Covered              
+        bin ids[15]                                         5          1          -    Covered              
+    Coverpoint cp_burst                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[AXI4_FIXED]                               18          1          -    Covered              
+        bin auto[AXI4_INCR]                                40          1          -    Covered              
+        bin auto[AXI4_WRAP]                                42          1          -    Covered              
+    Coverpoint cp_size                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin sizes[0]                                       28          1          -    Covered              
+        bin sizes[1]                                       24          1          -    Covered              
+        bin sizes[2]                                       24          1          -    Covered              
+        bin sizes[3]                                       24          1          -    Covered              
+    Coverpoint cp_len                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single                                          3          1          -    Covered              
+        bin short_burst                                    82          1          -    Covered              
+        bin long_burst                                      9          1          -    Covered              
+        bin max_burst                                       6          1          -    Covered              
+    Cross cx_burst_size                               100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRAP],sizes[3]>                  7          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[3]>                 11          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[3]>                 6          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[2]>                 10          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[2]>                  9          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[2]>                 5          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[1]>                 17          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[1]>                  6          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[1]>                 1          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[0]>                  8          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[0]>                 14          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[0]>                 6          1          -    Covered              
+    Cross cx_dir_id                                    50.00%        100          -    Uncovered            
+        covered/total bins:                                16         32          -                      
+        missing/total bins:                                16         32          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRITE],ids[15]>                  5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[14]>                  8          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[13]>                  6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[12]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[11]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[10]>                 11          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[9]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[8]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[7]>                   2          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[6]>                  10          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[5]>                   5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[4]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[3]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[2]>                   3          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[1]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[0]>                   6          1          -    Covered              
+            bin <auto[AXI4_READ],*>                         0          1         16    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_core  
+                                                       85.71%        100          -    Uncovered            
+    covered/total bins:                                    56         73          -                      
+    missing/total bins:                                    17         73          -                      
+    % Hit:                                             76.71%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_id                                  100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ids[0]                                          6          1          -    Covered              
+        bin ids[1]                                          6          1          -    Covered              
+        bin ids[2]                                          3          1          -    Covered              
+        bin ids[3]                                          6          1          -    Covered              
+        bin ids[4]                                          6          1          -    Covered              
+        bin ids[5]                                          5          1          -    Covered              
+        bin ids[6]                                         10          1          -    Covered              
+        bin ids[7]                                          2          1          -    Covered              
+        bin ids[8]                                          9          1          -    Covered              
+        bin ids[9]                                          9          1          -    Covered              
+        bin ids[10]                                        11          1          -    Covered              
+        bin ids[11]                                         4          1          -    Covered              
+        bin ids[12]                                         4          1          -    Covered              
+        bin ids[13]                                         6          1          -    Covered              
+        bin ids[14]                                         8          1          -    Covered              
+        bin ids[15]                                         5          1          -    Covered              
+    Coverpoint cp_burst                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[AXI4_FIXED]                               18          1          -    Covered              
+        bin auto[AXI4_INCR]                                40          1          -    Covered              
+        bin auto[AXI4_WRAP]                                42          1          -    Covered              
+    Coverpoint cp_size                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin sizes[0]                                       28          1          -    Covered              
+        bin sizes[1]                                       24          1          -    Covered              
+        bin sizes[2]                                       24          1          -    Covered              
+        bin sizes[3]                                       24          1          -    Covered              
+    Coverpoint cp_len                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single                                          3          1          -    Covered              
+        bin short_burst                                    82          1          -    Covered              
+        bin long_burst                                      9          1          -    Covered              
+        bin max_burst                                       6          1          -    Covered              
+    Cross cx_burst_size                               100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRAP],sizes[3]>                  7          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[3]>                 11          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[3]>                 6          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[2]>                 10          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[2]>                  9          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[2]>                 5          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[1]>                 17          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[1]>                  6          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[1]>                 1          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[0]>                  8          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[0]>                 14          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[0]>                 6          1          -    Covered              
+    Cross cx_dir_id                                    50.00%        100          -    Uncovered            
+        covered/total bins:                                16         32          -                      
+        missing/total bins:                                16         32          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRITE],ids[15]>                  5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[14]>                  8          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[13]>                  6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[12]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[11]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[10]>                 11          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[9]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[8]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[7]>                   2          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[6]>                  10          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[5]>                   5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[4]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[3]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[2]>                   3          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[1]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[0]>                   6          1          -    Covered              
+            bin <auto[AXI4_READ],*>                         0          1         16    ZERO                 
+ TYPE /axi4_pkg/axi4_coverage/cg_corner                75.00%        100          -    Uncovered            
+    covered/total bins:                                     4          6          -                      
+    missing/total bins:                                     2          6          -                      
+    % Hit:                                             66.66%        100          -                      
+    Coverpoint cp_unaligned                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin aligned                                       100          1          -    Covered              
+        bin unaligned                                       0          1          -    ZERO                 
+    Coverpoint cp_4kb_boundary                         50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin no_cross                                      100          1          -    Covered              
+        bin crosses                                         0          1          -    ZERO                 
+    Coverpoint cp_wrap_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                            20          1          -    Covered              
+    Coverpoint cp_max_incr                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                             6          1          -    Covered              
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_corner  
+                                                       75.00%        100          -    Uncovered            
+    covered/total bins:                                     4          6          -                      
+    missing/total bins:                                     2          6          -                      
+    % Hit:                                             66.66%        100          -                      
+    Coverpoint cp_unaligned                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin aligned                                       100          1          -    Covered              
+        bin unaligned                                       0          1          -    ZERO                 
+    Coverpoint cp_4kb_boundary                         50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin no_cross                                      100          1          -    Covered              
+        bin crosses                                         0          1          -    ZERO                 
+    Coverpoint cp_wrap_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                            20          1          -    Covered              
+    Coverpoint cp_max_incr                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                             6          1          -    Covered              
+ TYPE /axi4_pkg/axi4_coverage/cg_stress                 0.00%        100          -    ZERO                 
+    covered/total bins:                                     0         17          -                      
+    missing/total bins:                                    17         17          -                      
+    % Hit:                                              0.00%        100          -                      
+    Coverpoint cp_wait                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          4          -                      
+        missing/total bins:                                 4          4          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin none                                            0          1          -    ZERO                 
+        bin short_bp                                        0          1          -    ZERO                 
+        bin long_bp                                         0          1          -    ZERO                 
+        bin extreme                                         0          1          -    ZERO                 
+    Coverpoint cp_outstanding                           0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          3          -                      
+        missing/total bins:                                 3          3          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin low                                             0          1          -    ZERO                 
+        bin mid                                             0          1          -    ZERO                 
+        bin high                                            0          1          -    ZERO                 
+    Coverpoint #tr.dir__0#                              0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          2          -                      
+        missing/total bins:                                 2          2          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin auto[AXI4_WRITE]                                0          1          -    ZERO                 
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Cross cx_wait_dir                                   0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          8          -                      
+        missing/total bins:                                 8          8          -                      
+        % Hit:                                          0.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <*,*>                                       0          1          8    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_stress  
+                                                        0.00%        100          -    ZERO                 
+    covered/total bins:                                     0         17          -                      
+    missing/total bins:                                    17         17          -                      
+    % Hit:                                              0.00%        100          -                      
+    Coverpoint cp_wait                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          4          -                      
+        missing/total bins:                                 4          4          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin none                                            0          1          -    ZERO                 
+        bin short_bp                                        0          1          -    ZERO                 
+        bin long_bp                                         0          1          -    ZERO                 
+        bin extreme                                         0          1          -    ZERO                 
+    Coverpoint cp_outstanding                           0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          3          -                      
+        missing/total bins:                                 3          3          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin low                                             0          1          -    ZERO                 
+        bin mid                                             0          1          -    ZERO                 
+        bin high                                            0          1          -    ZERO                 
+    Coverpoint #tr.dir__0#                              0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          2          -                      
+        missing/total bins:                                 2          2          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin auto[AXI4_WRITE]                                0          1          -    ZERO                 
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Cross cx_wait_dir                                   0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          8          -                      
+        missing/total bins:                                 8          8          -                      
+        % Hit:                                          0.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <*,*>                                       0          1          8    ZERO                 
+ TYPE /axi4_pkg/axi4_coverage/cg_negative              10.00%        100          -    Uncovered            
+    covered/total bins:                                     1         10          -                      
+    missing/total bins:                                     9         10          -                      
+    % Hit:                                             10.00%        100          -                      
+    Coverpoint cp_violation                            10.00%        100          -    Uncovered            
+        covered/total bins:                                 1         10          -                      
+        missing/total bins:                                 9         10          -                      
+        % Hit:                                         10.00%        100          -                      
+        bin none                                          100          1          -    Covered              
+        bin cross_4kb                                       0          1          -    ZERO                 
+        bin wrap_bad_len                                    0          1          -    ZERO                 
+        bin size_too_big                                    0          1          -    ZERO                 
+        bin id_mismatch                                     0          1          -    ZERO                 
+        bin wlast_early                                     0          1          -    ZERO                 
+        bin valid_drop                                      0          1          -    ZERO                 
+        bin cache_reserved                                  0          1          -    ZERO                 
+        bin excl_align                                      0          1          -    ZERO                 
+        bin excl_len                                        0          1          -    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_negative  
+                                                       10.00%        100          -    Uncovered            
+    covered/total bins:                                     1         10          -                      
+    missing/total bins:                                     9         10          -                      
+    % Hit:                                             10.00%        100          -                      
+    Coverpoint cp_violation                            10.00%        100          -    Uncovered            
+        covered/total bins:                                 1         10          -                      
+        missing/total bins:                                 9         10          -                      
+        % Hit:                                         10.00%        100          -                      
+        bin none                                          100          1          -    Covered              
+        bin cross_4kb                                       0          1          -    ZERO                 
+        bin wrap_bad_len                                    0          1          -    ZERO                 
+        bin size_too_big                                    0          1          -    ZERO                 
+        bin id_mismatch                                     0          1          -    ZERO                 
+        bin wlast_early                                     0          1          -    ZERO                 
+        bin valid_drop                                      0          1          -    ZERO                 
+        bin cache_reserved                                  0          1          -    ZERO                 
+        bin excl_align                                      0          1          -    ZERO                 
+        bin excl_len                                        0          1          -    ZERO                 
+ TYPE /axi4_pkg/axi4_coverage/cg_attr                  65.95%        100          -    Uncovered            
+    covered/total bins:                                    71        112          -                      
+    missing/total bins:                                    41        112          -                      
+    % Hit:                                             63.39%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_lock                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        98          1          -    Covered              
+        bin auto[1]                                         2          1          -    Covered              
+    Coverpoint cp_cache_type                           83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin device_nb                                       8          1          -    Covered              
+        bin device_b                                       10          1          -    Covered              
+        bin normal_nc_nb                                   18          1          -    Covered              
+        bin normal_nc_b                                    15          1          -    Covered              
+        bin cacheable                                      49          1          -    Covered              
+        bin reserved                                        0          1          -    ZERO                 
+    Coverpoint cp_cache_raw                            62.50%        100          -    Uncovered            
+        covered/total bins:                                10         16          -                      
+        missing/total bins:                                 6         16          -                      
+        % Hit:                                         62.50%        100          -                      
+        bin v[0]                                            8          1          -    Covered              
+        bin v[1]                                           10          1          -    Covered              
+        bin v[2]                                           18          1          -    Covered              
+        bin v[3]                                           15          1          -    Covered              
+        bin v[4]                                            0          1          -    ZERO                 
+        bin v[5]                                            0          1          -    ZERO                 
+        bin v[6]                                            8          1          -    Covered              
+        bin v[7]                                           11          1          -    Covered              
+        bin v[8]                                            0          1          -    ZERO                 
+        bin v[9]                                            0          1          -    ZERO                 
+        bin v[10]                                           8          1          -    Covered              
+        bin v[11]                                           6          1          -    Covered              
+        bin v[12]                                           0          1          -    ZERO                 
+        bin v[13]                                           0          1          -    ZERO                 
+        bin v[14]                                           7          1          -    Covered              
+        bin v[15]                                           9          1          -    Covered              
+    Coverpoint cp_prot                                100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin p[0]                                           17          1          -    Covered              
+        bin p[1]                                           23          1          -    Covered              
+        bin p[2]                                            8          1          -    Covered              
+        bin p[3]                                           16          1          -    Covered              
+        bin p[4]                                            6          1          -    Covered              
+        bin p[5]                                           18          1          -    Covered              
+        bin p[6]                                            3          1          -    Covered              
+        bin p[7]                                            9          1          -    Covered              
+    Coverpoint cp_region                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin r[0]                                           30          1          -    Covered              
+        bin r[1]                                           21          1          -    Covered              
+        bin r[2]                                           26          1          -    Covered              
+        bin r[3]                                           23          1          -    Covered              
+    Coverpoint cp_allowed                              50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin allowed                                       100          1          -    Covered              
+        bin denied                                          0          1          -    ZERO                 
+    Coverpoint cp_qos                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           47          1          -    Covered              
+        bin low                                            25          1          -    Covered              
+        bin high                                           21          1          -    Covered              
+        bin max                                             7          1          -    Covered              
+    Coverpoint cp_resp                                 33.33%        100          -    Uncovered            
+        covered/total bins:                                 1          3          -                      
+        missing/total bins:                                 2          3          -                      
+        % Hit:                                         33.33%        100          -                      
+        bin okay                                          100          1          -    Covered              
+        bin exokay                                          0          1          -    ZERO                 
+        bin slverr                                          0          1          -    ZERO                 
+    Cross cx_prot_region                               62.50%        100          -    Uncovered            
+        covered/total bins:                                20         32          -                      
+        missing/total bins:                                12         32          -                      
+        % Hit:                                         62.50%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <p[3],r[3]>                                 7          1          -    Covered              
+            bin <p[2],r[3]>                                 6          1          -    Covered              
+            bin <p[1],r[3]>                                 6          1          -    Covered              
+            bin <p[0],r[3]>                                 4          1          -    Covered              
+            bin <p[7],r[2]>                                 5          1          -    Covered              
+            bin <p[5],r[2]>                                 8          1          -    Covered              
+            bin <p[3],r[2]>                                 7          1          -    Covered              
+            bin <p[1],r[2]>                                 6          1          -    Covered              
+            bin <p[5],r[1]>                                 6          1          -    Covered              
+            bin <p[4],r[1]>                                 3          1          -    Covered              
+            bin <p[1],r[1]>                                 4          1          -    Covered              
+            bin <p[0],r[1]>                                 8          1          -    Covered              
+            bin <p[7],r[0]>                                 4          1          -    Covered              
+            bin <p[6],r[0]>                                 3          1          -    Covered              
+            bin <p[5],r[0]>                                 4          1          -    Covered              
+            bin <p[4],r[0]>                                 3          1          -    Covered              
+            bin <p[3],r[0]>                                 2          1          -    Covered              
+            bin <p[2],r[0]>                                 2          1          -    Covered              
+            bin <p[1],r[0]>                                 7          1          -    Covered              
+            bin <p[0],r[0]>                                 5          1          -    Covered              
+            bin <p[7],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[3]>                                 0          1          1    ZERO                 
+            bin <p[5],r[3]>                                 0          1          1    ZERO                 
+            bin <p[4],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[2]>                                 0          1          1    ZERO                 
+            bin <p[4],r[2]>                                 0          1          1    ZERO                 
+            bin <p[2],r[2]>                                 0          1          1    ZERO                 
+            bin <p[0],r[2]>                                 0          1          1    ZERO                 
+            bin <p[7],r[1]>                                 0          1          1    ZERO                 
+            bin <p[6],r[1]>                                 0          1          1    ZERO                 
+            bin <p[3],r[1]>                                 0          1          1    ZERO                 
+            bin <p[2],r[1]>                                 0          1          1    ZERO                 
+    Cross cx_region_allowed                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <r[3],allowed>                             23          1          -    Covered              
+            bin <r[2],allowed>                             26          1          -    Covered              
+            bin <r[1],allowed>                             21          1          -    Covered              
+            bin <r[0],allowed>                             30          1          -    Covered              
+            bin <*,denied>                                  0          1          4    ZERO                 
+    Cross cx_lock_resp                                 40.00%        100          -    Uncovered            
+        covered/total bins:                                 2          5          -                      
+        missing/total bins:                                 3          5          -                      
+        % Hit:                                         40.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],okay>                              2          1          -    Covered              
+            bin <auto[0],okay>                             98          1          -    Covered              
+            bin <*,slverr>                                  0          1          2    ZERO                 
+            bin <*,exokay>                                  0          1          1    ZERO                 
+        Illegal and Ignore Bins:
+            illegal_bin exokay_without_lock                 0                     -    ZERO                 
+    Cross cx_qos_dir                                   50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <max,auto[AXI4_WRITE]>                      7          1          -    Covered              
+            bin <high,auto[AXI4_WRITE]>                    21          1          -    Covered              
+            bin <low,auto[AXI4_WRITE]>                     25          1          -    Covered              
+            bin <zero,auto[AXI4_WRITE]>                    47          1          -    Covered              
+            bin <*,auto[AXI4_READ]>                         0          1          4    ZERO                 
+    Cross cx_cache_dir                                 41.66%        100          -    Uncovered            
+        covered/total bins:                                 5         12          -                      
+        missing/total bins:                                 7         12          -                      
+        % Hit:                                         41.66%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <cacheable,auto[AXI4_WRITE]>               49          1          -    Covered              
+            bin <normal_nc_b,auto[AXI4_WRITE]>             15          1          -    Covered              
+            bin <normal_nc_nb,auto[AXI4_WRITE]>            18          1          -    Covered              
+            bin <device_b,auto[AXI4_WRITE]>                10          1          -    Covered              
+            bin <device_nb,auto[AXI4_WRITE]>                8          1          -    Covered              
+            bin <reserved,*>                                0          1          2    ZERO                 
+            bin <*,auto[AXI4_READ]>                         0          1          6    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_attr  
+                                                       65.95%        100          -    Uncovered            
+    covered/total bins:                                    71        112          -                      
+    missing/total bins:                                    41        112          -                      
+    % Hit:                                             63.39%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_lock                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        98          1          -    Covered              
+        bin auto[1]                                         2          1          -    Covered              
+    Coverpoint cp_cache_type                           83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin device_nb                                       8          1          -    Covered              
+        bin device_b                                       10          1          -    Covered              
+        bin normal_nc_nb                                   18          1          -    Covered              
+        bin normal_nc_b                                    15          1          -    Covered              
+        bin cacheable                                      49          1          -    Covered              
+        bin reserved                                        0          1          -    ZERO                 
+    Coverpoint cp_cache_raw                            62.50%        100          -    Uncovered            
+        covered/total bins:                                10         16          -                      
+        missing/total bins:                                 6         16          -                      
+        % Hit:                                         62.50%        100          -                      
+        bin v[0]                                            8          1          -    Covered              
+        bin v[1]                                           10          1          -    Covered              
+        bin v[2]                                           18          1          -    Covered              
+        bin v[3]                                           15          1          -    Covered              
+        bin v[4]                                            0          1          -    ZERO                 
+        bin v[5]                                            0          1          -    ZERO                 
+        bin v[6]                                            8          1          -    Covered              
+        bin v[7]                                           11          1          -    Covered              
+        bin v[8]                                            0          1          -    ZERO                 
+        bin v[9]                                            0          1          -    ZERO                 
+        bin v[10]                                           8          1          -    Covered              
+        bin v[11]                                           6          1          -    Covered              
+        bin v[12]                                           0          1          -    ZERO                 
+        bin v[13]                                           0          1          -    ZERO                 
+        bin v[14]                                           7          1          -    Covered              
+        bin v[15]                                           9          1          -    Covered              
+    Coverpoint cp_prot                                100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin p[0]                                           17          1          -    Covered              
+        bin p[1]                                           23          1          -    Covered              
+        bin p[2]                                            8          1          -    Covered              
+        bin p[3]                                           16          1          -    Covered              
+        bin p[4]                                            6          1          -    Covered              
+        bin p[5]                                           18          1          -    Covered              
+        bin p[6]                                            3          1          -    Covered              
+        bin p[7]                                            9          1          -    Covered              
+    Coverpoint cp_region                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin r[0]                                           30          1          -    Covered              
+        bin r[1]                                           21          1          -    Covered              
+        bin r[2]                                           26          1          -    Covered              
+        bin r[3]                                           23          1          -    Covered              
+    Coverpoint cp_allowed                              50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin allowed                                       100          1          -    Covered              
+        bin denied                                          0          1          -    ZERO                 
+    Coverpoint cp_qos                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           47          1          -    Covered              
+        bin low                                            25          1          -    Covered              
+        bin high                                           21          1          -    Covered              
+        bin max                                             7          1          -    Covered              
+    Coverpoint cp_resp                                 33.33%        100          -    Uncovered            
+        covered/total bins:                                 1          3          -                      
+        missing/total bins:                                 2          3          -                      
+        % Hit:                                         33.33%        100          -                      
+        bin okay                                          100          1          -    Covered              
+        bin exokay                                          0          1          -    ZERO                 
+        bin slverr                                          0          1          -    ZERO                 
+    Cross cx_prot_region                               62.50%        100          -    Uncovered            
+        covered/total bins:                                20         32          -                      
+        missing/total bins:                                12         32          -                      
+        % Hit:                                         62.50%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <p[3],r[3]>                                 7          1          -    Covered              
+            bin <p[2],r[3]>                                 6          1          -    Covered              
+            bin <p[1],r[3]>                                 6          1          -    Covered              
+            bin <p[0],r[3]>                                 4          1          -    Covered              
+            bin <p[7],r[2]>                                 5          1          -    Covered              
+            bin <p[5],r[2]>                                 8          1          -    Covered              
+            bin <p[3],r[2]>                                 7          1          -    Covered              
+            bin <p[1],r[2]>                                 6          1          -    Covered              
+            bin <p[5],r[1]>                                 6          1          -    Covered              
+            bin <p[4],r[1]>                                 3          1          -    Covered              
+            bin <p[1],r[1]>                                 4          1          -    Covered              
+            bin <p[0],r[1]>                                 8          1          -    Covered              
+            bin <p[7],r[0]>                                 4          1          -    Covered              
+            bin <p[6],r[0]>                                 3          1          -    Covered              
+            bin <p[5],r[0]>                                 4          1          -    Covered              
+            bin <p[4],r[0]>                                 3          1          -    Covered              
+            bin <p[3],r[0]>                                 2          1          -    Covered              
+            bin <p[2],r[0]>                                 2          1          -    Covered              
+            bin <p[1],r[0]>                                 7          1          -    Covered              
+            bin <p[0],r[0]>                                 5          1          -    Covered              
+            bin <p[7],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[3]>                                 0          1          1    ZERO                 
+            bin <p[5],r[3]>                                 0          1          1    ZERO                 
+            bin <p[4],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[2]>                                 0          1          1    ZERO                 
+            bin <p[4],r[2]>                                 0          1          1    ZERO                 
+            bin <p[2],r[2]>                                 0          1          1    ZERO                 
+            bin <p[0],r[2]>                                 0          1          1    ZERO                 
+            bin <p[7],r[1]>                                 0          1          1    ZERO                 
+            bin <p[6],r[1]>                                 0          1          1    ZERO                 
+            bin <p[3],r[1]>                                 0          1          1    ZERO                 
+            bin <p[2],r[1]>                                 0          1          1    ZERO                 
+    Cross cx_region_allowed                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <r[3],allowed>                             23          1          -    Covered              
+            bin <r[2],allowed>                             26          1          -    Covered              
+            bin <r[1],allowed>                             21          1          -    Covered              
+            bin <r[0],allowed>                             30          1          -    Covered              
+            bin <*,denied>                                  0          1          4    ZERO                 
+    Cross cx_lock_resp                                 40.00%        100          -    Uncovered            
+        covered/total bins:                                 2          5          -                      
+        missing/total bins:                                 3          5          -                      
+        % Hit:                                         40.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],okay>                              2          1          -    Covered              
+            bin <auto[0],okay>                             98          1          -    Covered              
+            bin <*,slverr>                                  0          1          2    ZERO                 
+            bin <*,exokay>                                  0          1          1    ZERO                 
+        Illegal and Ignore Bins:
+            illegal_bin exokay_without_lock                 0                     -    ZERO                 
+    Cross cx_qos_dir                                   50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <max,auto[AXI4_WRITE]>                      7          1          -    Covered              
+            bin <high,auto[AXI4_WRITE]>                    21          1          -    Covered              
+            bin <low,auto[AXI4_WRITE]>                     25          1          -    Covered              
+            bin <zero,auto[AXI4_WRITE]>                    47          1          -    Covered              
+            bin <*,auto[AXI4_READ]>                         0          1          4    ZERO                 
+    Cross cx_cache_dir                                 41.66%        100          -    Uncovered            
+        covered/total bins:                                 5         12          -                      
+        missing/total bins:                                 7         12          -                      
+        % Hit:                                         41.66%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <cacheable,auto[AXI4_WRITE]>               49          1          -    Covered              
+            bin <normal_nc_b,auto[AXI4_WRITE]>             15          1          -    Covered              
+            bin <normal_nc_nb,auto[AXI4_WRITE]>            18          1          -    Covered              
+            bin <device_b,auto[AXI4_WRITE]>                10          1          -    Covered              
+            bin <device_nb,auto[AXI4_WRITE]>                8          1          -    Covered              
+            bin <reserved,*>                                0          1          2    ZERO                 
+            bin <*,auto[AXI4_READ]>                         0          1          6    ZERO                 
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /axi4_pkg/axi4_coverage/cg_core                  85.71%        100          -    Uncovered            
+    covered/total bins:                                    56         73          -                      
+    missing/total bins:                                    17         73          -                      
+    % Hit:                                             76.71%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_id                                  100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ids[0]                                          6          1          -    Covered              
+        bin ids[1]                                          6          1          -    Covered              
+        bin ids[2]                                          3          1          -    Covered              
+        bin ids[3]                                          6          1          -    Covered              
+        bin ids[4]                                          6          1          -    Covered              
+        bin ids[5]                                          5          1          -    Covered              
+        bin ids[6]                                         10          1          -    Covered              
+        bin ids[7]                                          2          1          -    Covered              
+        bin ids[8]                                          9          1          -    Covered              
+        bin ids[9]                                          9          1          -    Covered              
+        bin ids[10]                                        11          1          -    Covered              
+        bin ids[11]                                         4          1          -    Covered              
+        bin ids[12]                                         4          1          -    Covered              
+        bin ids[13]                                         6          1          -    Covered              
+        bin ids[14]                                         8          1          -    Covered              
+        bin ids[15]                                         5          1          -    Covered              
+    Coverpoint cp_burst                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[AXI4_FIXED]                               18          1          -    Covered              
+        bin auto[AXI4_INCR]                                40          1          -    Covered              
+        bin auto[AXI4_WRAP]                                42          1          -    Covered              
+    Coverpoint cp_size                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin sizes[0]                                       28          1          -    Covered              
+        bin sizes[1]                                       24          1          -    Covered              
+        bin sizes[2]                                       24          1          -    Covered              
+        bin sizes[3]                                       24          1          -    Covered              
+    Coverpoint cp_len                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single                                          3          1          -    Covered              
+        bin short_burst                                    82          1          -    Covered              
+        bin long_burst                                      9          1          -    Covered              
+        bin max_burst                                       6          1          -    Covered              
+    Cross cx_burst_size                               100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRAP],sizes[3]>                  7          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[3]>                 11          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[3]>                 6          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[2]>                 10          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[2]>                  9          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[2]>                 5          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[1]>                 17          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[1]>                  6          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[1]>                 1          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[0]>                  8          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[0]>                 14          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[0]>                 6          1          -    Covered              
+    Cross cx_dir_id                                    50.00%        100          -    Uncovered            
+        covered/total bins:                                16         32          -                      
+        missing/total bins:                                16         32          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRITE],ids[15]>                  5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[14]>                  8          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[13]>                  6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[12]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[11]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[10]>                 11          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[9]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[8]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[7]>                   2          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[6]>                  10          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[5]>                   5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[4]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[3]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[2]>                   3          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[1]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[0]>                   6          1          -    Covered              
+            bin <auto[AXI4_READ],*>                         0          1         16    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_core  
+                                                       85.71%        100          -    Uncovered            
+    covered/total bins:                                    56         73          -                      
+    missing/total bins:                                    17         73          -                      
+    % Hit:                                             76.71%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_id                                  100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin ids[0]                                          6          1          -    Covered              
+        bin ids[1]                                          6          1          -    Covered              
+        bin ids[2]                                          3          1          -    Covered              
+        bin ids[3]                                          6          1          -    Covered              
+        bin ids[4]                                          6          1          -    Covered              
+        bin ids[5]                                          5          1          -    Covered              
+        bin ids[6]                                         10          1          -    Covered              
+        bin ids[7]                                          2          1          -    Covered              
+        bin ids[8]                                          9          1          -    Covered              
+        bin ids[9]                                          9          1          -    Covered              
+        bin ids[10]                                        11          1          -    Covered              
+        bin ids[11]                                         4          1          -    Covered              
+        bin ids[12]                                         4          1          -    Covered              
+        bin ids[13]                                         6          1          -    Covered              
+        bin ids[14]                                         8          1          -    Covered              
+        bin ids[15]                                         5          1          -    Covered              
+    Coverpoint cp_burst                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[AXI4_FIXED]                               18          1          -    Covered              
+        bin auto[AXI4_INCR]                                40          1          -    Covered              
+        bin auto[AXI4_WRAP]                                42          1          -    Covered              
+    Coverpoint cp_size                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin sizes[0]                                       28          1          -    Covered              
+        bin sizes[1]                                       24          1          -    Covered              
+        bin sizes[2]                                       24          1          -    Covered              
+        bin sizes[3]                                       24          1          -    Covered              
+    Coverpoint cp_len                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single                                          3          1          -    Covered              
+        bin short_burst                                    82          1          -    Covered              
+        bin long_burst                                      9          1          -    Covered              
+        bin max_burst                                       6          1          -    Covered              
+    Cross cx_burst_size                               100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRAP],sizes[3]>                  7          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[3]>                 11          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[3]>                 6          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[2]>                 10          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[2]>                  9          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[2]>                 5          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[1]>                 17          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[1]>                  6          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[1]>                 1          1          -    Covered              
+            bin <auto[AXI4_WRAP],sizes[0]>                  8          1          -    Covered              
+            bin <auto[AXI4_INCR],sizes[0]>                 14          1          -    Covered              
+            bin <auto[AXI4_FIXED],sizes[0]>                 6          1          -    Covered              
+    Cross cx_dir_id                                    50.00%        100          -    Uncovered            
+        covered/total bins:                                16         32          -                      
+        missing/total bins:                                16         32          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[AXI4_WRITE],ids[15]>                  5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[14]>                  8          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[13]>                  6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[12]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[11]>                  4          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[10]>                 11          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[9]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[8]>                   9          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[7]>                   2          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[6]>                  10          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[5]>                   5          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[4]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[3]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[2]>                   3          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[1]>                   6          1          -    Covered              
+            bin <auto[AXI4_WRITE],ids[0]>                   6          1          -    Covered              
+            bin <auto[AXI4_READ],*>                         0          1         16    ZERO                 
+ TYPE /axi4_pkg/axi4_coverage/cg_corner                75.00%        100          -    Uncovered            
+    covered/total bins:                                     4          6          -                      
+    missing/total bins:                                     2          6          -                      
+    % Hit:                                             66.66%        100          -                      
+    Coverpoint cp_unaligned                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin aligned                                       100          1          -    Covered              
+        bin unaligned                                       0          1          -    ZERO                 
+    Coverpoint cp_4kb_boundary                         50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin no_cross                                      100          1          -    Covered              
+        bin crosses                                         0          1          -    ZERO                 
+    Coverpoint cp_wrap_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                            20          1          -    Covered              
+    Coverpoint cp_max_incr                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                             6          1          -    Covered              
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_corner  
+                                                       75.00%        100          -    Uncovered            
+    covered/total bins:                                     4          6          -                      
+    missing/total bins:                                     2          6          -                      
+    % Hit:                                             66.66%        100          -                      
+    Coverpoint cp_unaligned                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin aligned                                       100          1          -    Covered              
+        bin unaligned                                       0          1          -    ZERO                 
+    Coverpoint cp_4kb_boundary                         50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin no_cross                                      100          1          -    Covered              
+        bin crosses                                         0          1          -    ZERO                 
+    Coverpoint cp_wrap_max                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                            20          1          -    Covered              
+    Coverpoint cp_max_incr                            100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin hit                                             6          1          -    Covered              
+ TYPE /axi4_pkg/axi4_coverage/cg_stress                 0.00%        100          -    ZERO                 
+    covered/total bins:                                     0         17          -                      
+    missing/total bins:                                    17         17          -                      
+    % Hit:                                              0.00%        100          -                      
+    Coverpoint cp_wait                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          4          -                      
+        missing/total bins:                                 4          4          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin none                                            0          1          -    ZERO                 
+        bin short_bp                                        0          1          -    ZERO                 
+        bin long_bp                                         0          1          -    ZERO                 
+        bin extreme                                         0          1          -    ZERO                 
+    Coverpoint cp_outstanding                           0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          3          -                      
+        missing/total bins:                                 3          3          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin low                                             0          1          -    ZERO                 
+        bin mid                                             0          1          -    ZERO                 
+        bin high                                            0          1          -    ZERO                 
+    Coverpoint #tr.dir__0#                              0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          2          -                      
+        missing/total bins:                                 2          2          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin auto[AXI4_WRITE]                                0          1          -    ZERO                 
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Cross cx_wait_dir                                   0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          8          -                      
+        missing/total bins:                                 8          8          -                      
+        % Hit:                                          0.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <*,*>                                       0          1          8    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_stress  
+                                                        0.00%        100          -    ZERO                 
+    covered/total bins:                                     0         17          -                      
+    missing/total bins:                                    17         17          -                      
+    % Hit:                                              0.00%        100          -                      
+    Coverpoint cp_wait                                  0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          4          -                      
+        missing/total bins:                                 4          4          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin none                                            0          1          -    ZERO                 
+        bin short_bp                                        0          1          -    ZERO                 
+        bin long_bp                                         0          1          -    ZERO                 
+        bin extreme                                         0          1          -    ZERO                 
+    Coverpoint cp_outstanding                           0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          3          -                      
+        missing/total bins:                                 3          3          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin low                                             0          1          -    ZERO                 
+        bin mid                                             0          1          -    ZERO                 
+        bin high                                            0          1          -    ZERO                 
+    Coverpoint #tr.dir__0#                              0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          2          -                      
+        missing/total bins:                                 2          2          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin auto[AXI4_WRITE]                                0          1          -    ZERO                 
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Cross cx_wait_dir                                   0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          8          -                      
+        missing/total bins:                                 8          8          -                      
+        % Hit:                                          0.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <*,*>                                       0          1          8    ZERO                 
+ TYPE /axi4_pkg/axi4_coverage/cg_negative              10.00%        100          -    Uncovered            
+    covered/total bins:                                     1         10          -                      
+    missing/total bins:                                     9         10          -                      
+    % Hit:                                             10.00%        100          -                      
+    Coverpoint cp_violation                            10.00%        100          -    Uncovered            
+        covered/total bins:                                 1         10          -                      
+        missing/total bins:                                 9         10          -                      
+        % Hit:                                         10.00%        100          -                      
+        bin none                                          100          1          -    Covered              
+        bin cross_4kb                                       0          1          -    ZERO                 
+        bin wrap_bad_len                                    0          1          -    ZERO                 
+        bin size_too_big                                    0          1          -    ZERO                 
+        bin id_mismatch                                     0          1          -    ZERO                 
+        bin wlast_early                                     0          1          -    ZERO                 
+        bin valid_drop                                      0          1          -    ZERO                 
+        bin cache_reserved                                  0          1          -    ZERO                 
+        bin excl_align                                      0          1          -    ZERO                 
+        bin excl_len                                        0          1          -    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_negative  
+                                                       10.00%        100          -    Uncovered            
+    covered/total bins:                                     1         10          -                      
+    missing/total bins:                                     9         10          -                      
+    % Hit:                                             10.00%        100          -                      
+    Coverpoint cp_violation                            10.00%        100          -    Uncovered            
+        covered/total bins:                                 1         10          -                      
+        missing/total bins:                                 9         10          -                      
+        % Hit:                                         10.00%        100          -                      
+        bin none                                          100          1          -    Covered              
+        bin cross_4kb                                       0          1          -    ZERO                 
+        bin wrap_bad_len                                    0          1          -    ZERO                 
+        bin size_too_big                                    0          1          -    ZERO                 
+        bin id_mismatch                                     0          1          -    ZERO                 
+        bin wlast_early                                     0          1          -    ZERO                 
+        bin valid_drop                                      0          1          -    ZERO                 
+        bin cache_reserved                                  0          1          -    ZERO                 
+        bin excl_align                                      0          1          -    ZERO                 
+        bin excl_len                                        0          1          -    ZERO                 
+ TYPE /axi4_pkg/axi4_coverage/cg_attr                  65.95%        100          -    Uncovered            
+    covered/total bins:                                    71        112          -                      
+    missing/total bins:                                    41        112          -                      
+    % Hit:                                             63.39%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_lock                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        98          1          -    Covered              
+        bin auto[1]                                         2          1          -    Covered              
+    Coverpoint cp_cache_type                           83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin device_nb                                       8          1          -    Covered              
+        bin device_b                                       10          1          -    Covered              
+        bin normal_nc_nb                                   18          1          -    Covered              
+        bin normal_nc_b                                    15          1          -    Covered              
+        bin cacheable                                      49          1          -    Covered              
+        bin reserved                                        0          1          -    ZERO                 
+    Coverpoint cp_cache_raw                            62.50%        100          -    Uncovered            
+        covered/total bins:                                10         16          -                      
+        missing/total bins:                                 6         16          -                      
+        % Hit:                                         62.50%        100          -                      
+        bin v[0]                                            8          1          -    Covered              
+        bin v[1]                                           10          1          -    Covered              
+        bin v[2]                                           18          1          -    Covered              
+        bin v[3]                                           15          1          -    Covered              
+        bin v[4]                                            0          1          -    ZERO                 
+        bin v[5]                                            0          1          -    ZERO                 
+        bin v[6]                                            8          1          -    Covered              
+        bin v[7]                                           11          1          -    Covered              
+        bin v[8]                                            0          1          -    ZERO                 
+        bin v[9]                                            0          1          -    ZERO                 
+        bin v[10]                                           8          1          -    Covered              
+        bin v[11]                                           6          1          -    Covered              
+        bin v[12]                                           0          1          -    ZERO                 
+        bin v[13]                                           0          1          -    ZERO                 
+        bin v[14]                                           7          1          -    Covered              
+        bin v[15]                                           9          1          -    Covered              
+    Coverpoint cp_prot                                100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin p[0]                                           17          1          -    Covered              
+        bin p[1]                                           23          1          -    Covered              
+        bin p[2]                                            8          1          -    Covered              
+        bin p[3]                                           16          1          -    Covered              
+        bin p[4]                                            6          1          -    Covered              
+        bin p[5]                                           18          1          -    Covered              
+        bin p[6]                                            3          1          -    Covered              
+        bin p[7]                                            9          1          -    Covered              
+    Coverpoint cp_region                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin r[0]                                           30          1          -    Covered              
+        bin r[1]                                           21          1          -    Covered              
+        bin r[2]                                           26          1          -    Covered              
+        bin r[3]                                           23          1          -    Covered              
+    Coverpoint cp_allowed                              50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin allowed                                       100          1          -    Covered              
+        bin denied                                          0          1          -    ZERO                 
+    Coverpoint cp_qos                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           47          1          -    Covered              
+        bin low                                            25          1          -    Covered              
+        bin high                                           21          1          -    Covered              
+        bin max                                             7          1          -    Covered              
+    Coverpoint cp_resp                                 33.33%        100          -    Uncovered            
+        covered/total bins:                                 1          3          -                      
+        missing/total bins:                                 2          3          -                      
+        % Hit:                                         33.33%        100          -                      
+        bin okay                                          100          1          -    Covered              
+        bin exokay                                          0          1          -    ZERO                 
+        bin slverr                                          0          1          -    ZERO                 
+    Cross cx_prot_region                               62.50%        100          -    Uncovered            
+        covered/total bins:                                20         32          -                      
+        missing/total bins:                                12         32          -                      
+        % Hit:                                         62.50%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <p[3],r[3]>                                 7          1          -    Covered              
+            bin <p[2],r[3]>                                 6          1          -    Covered              
+            bin <p[1],r[3]>                                 6          1          -    Covered              
+            bin <p[0],r[3]>                                 4          1          -    Covered              
+            bin <p[7],r[2]>                                 5          1          -    Covered              
+            bin <p[5],r[2]>                                 8          1          -    Covered              
+            bin <p[3],r[2]>                                 7          1          -    Covered              
+            bin <p[1],r[2]>                                 6          1          -    Covered              
+            bin <p[5],r[1]>                                 6          1          -    Covered              
+            bin <p[4],r[1]>                                 3          1          -    Covered              
+            bin <p[1],r[1]>                                 4          1          -    Covered              
+            bin <p[0],r[1]>                                 8          1          -    Covered              
+            bin <p[7],r[0]>                                 4          1          -    Covered              
+            bin <p[6],r[0]>                                 3          1          -    Covered              
+            bin <p[5],r[0]>                                 4          1          -    Covered              
+            bin <p[4],r[0]>                                 3          1          -    Covered              
+            bin <p[3],r[0]>                                 2          1          -    Covered              
+            bin <p[2],r[0]>                                 2          1          -    Covered              
+            bin <p[1],r[0]>                                 7          1          -    Covered              
+            bin <p[0],r[0]>                                 5          1          -    Covered              
+            bin <p[7],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[3]>                                 0          1          1    ZERO                 
+            bin <p[5],r[3]>                                 0          1          1    ZERO                 
+            bin <p[4],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[2]>                                 0          1          1    ZERO                 
+            bin <p[4],r[2]>                                 0          1          1    ZERO                 
+            bin <p[2],r[2]>                                 0          1          1    ZERO                 
+            bin <p[0],r[2]>                                 0          1          1    ZERO                 
+            bin <p[7],r[1]>                                 0          1          1    ZERO                 
+            bin <p[6],r[1]>                                 0          1          1    ZERO                 
+            bin <p[3],r[1]>                                 0          1          1    ZERO                 
+            bin <p[2],r[1]>                                 0          1          1    ZERO                 
+    Cross cx_region_allowed                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <r[3],allowed>                             23          1          -    Covered              
+            bin <r[2],allowed>                             26          1          -    Covered              
+            bin <r[1],allowed>                             21          1          -    Covered              
+            bin <r[0],allowed>                             30          1          -    Covered              
+            bin <*,denied>                                  0          1          4    ZERO                 
+    Cross cx_lock_resp                                 40.00%        100          -    Uncovered            
+        covered/total bins:                                 2          5          -                      
+        missing/total bins:                                 3          5          -                      
+        % Hit:                                         40.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],okay>                              2          1          -    Covered              
+            bin <auto[0],okay>                             98          1          -    Covered              
+            bin <*,slverr>                                  0          1          2    ZERO                 
+            bin <*,exokay>                                  0          1          1    ZERO                 
+        Illegal and Ignore Bins:
+            illegal_bin exokay_without_lock                 0                     -    ZERO                 
+    Cross cx_qos_dir                                   50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <max,auto[AXI4_WRITE]>                      7          1          -    Covered              
+            bin <high,auto[AXI4_WRITE]>                    21          1          -    Covered              
+            bin <low,auto[AXI4_WRITE]>                     25          1          -    Covered              
+            bin <zero,auto[AXI4_WRITE]>                    47          1          -    Covered              
+            bin <*,auto[AXI4_READ]>                         0          1          4    ZERO                 
+    Cross cx_cache_dir                                 41.66%        100          -    Uncovered            
+        covered/total bins:                                 5         12          -                      
+        missing/total bins:                                 7         12          -                      
+        % Hit:                                         41.66%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <cacheable,auto[AXI4_WRITE]>               49          1          -    Covered              
+            bin <normal_nc_b,auto[AXI4_WRITE]>             15          1          -    Covered              
+            bin <normal_nc_nb,auto[AXI4_WRITE]>            18          1          -    Covered              
+            bin <device_b,auto[AXI4_WRITE]>                10          1          -    Covered              
+            bin <device_nb,auto[AXI4_WRITE]>                8          1          -    Covered              
+            bin <reserved,*>                                0          1          2    ZERO                 
+            bin <*,auto[AXI4_READ]>                         0          1          6    ZERO                 
+ Covergroup instance \/axi4_pkg::axi4_coverage::cg_attr  
+                                                       65.95%        100          -    Uncovered            
+    covered/total bins:                                    71        112          -                      
+    missing/total bins:                                    41        112          -                      
+    % Hit:                                             63.39%        100          -                      
+    Coverpoint cp_dir                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin auto[AXI4_WRITE]                              100          1          -    Covered              
+        bin auto[AXI4_READ]                                 0          1          -    ZERO                 
+    Coverpoint cp_lock                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        98          1          -    Covered              
+        bin auto[1]                                         2          1          -    Covered              
+    Coverpoint cp_cache_type                           83.33%        100          -    Uncovered            
+        covered/total bins:                                 5          6          -                      
+        missing/total bins:                                 1          6          -                      
+        % Hit:                                         83.33%        100          -                      
+        bin device_nb                                       8          1          -    Covered              
+        bin device_b                                       10          1          -    Covered              
+        bin normal_nc_nb                                   18          1          -    Covered              
+        bin normal_nc_b                                    15          1          -    Covered              
+        bin cacheable                                      49          1          -    Covered              
+        bin reserved                                        0          1          -    ZERO                 
+    Coverpoint cp_cache_raw                            62.50%        100          -    Uncovered            
+        covered/total bins:                                10         16          -                      
+        missing/total bins:                                 6         16          -                      
+        % Hit:                                         62.50%        100          -                      
+        bin v[0]                                            8          1          -    Covered              
+        bin v[1]                                           10          1          -    Covered              
+        bin v[2]                                           18          1          -    Covered              
+        bin v[3]                                           15          1          -    Covered              
+        bin v[4]                                            0          1          -    ZERO                 
+        bin v[5]                                            0          1          -    ZERO                 
+        bin v[6]                                            8          1          -    Covered              
+        bin v[7]                                           11          1          -    Covered              
+        bin v[8]                                            0          1          -    ZERO                 
+        bin v[9]                                            0          1          -    ZERO                 
+        bin v[10]                                           8          1          -    Covered              
+        bin v[11]                                           6          1          -    Covered              
+        bin v[12]                                           0          1          -    ZERO                 
+        bin v[13]                                           0          1          -    ZERO                 
+        bin v[14]                                           7          1          -    Covered              
+        bin v[15]                                           9          1          -    Covered              
+    Coverpoint cp_prot                                100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin p[0]                                           17          1          -    Covered              
+        bin p[1]                                           23          1          -    Covered              
+        bin p[2]                                            8          1          -    Covered              
+        bin p[3]                                           16          1          -    Covered              
+        bin p[4]                                            6          1          -    Covered              
+        bin p[5]                                           18          1          -    Covered              
+        bin p[6]                                            3          1          -    Covered              
+        bin p[7]                                            9          1          -    Covered              
+    Coverpoint cp_region                              100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin r[0]                                           30          1          -    Covered              
+        bin r[1]                                           21          1          -    Covered              
+        bin r[2]                                           26          1          -    Covered              
+        bin r[3]                                           23          1          -    Covered              
+    Coverpoint cp_allowed                              50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin allowed                                       100          1          -    Covered              
+        bin denied                                          0          1          -    ZERO                 
+    Coverpoint cp_qos                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           47          1          -    Covered              
+        bin low                                            25          1          -    Covered              
+        bin high                                           21          1          -    Covered              
+        bin max                                             7          1          -    Covered              
+    Coverpoint cp_resp                                 33.33%        100          -    Uncovered            
+        covered/total bins:                                 1          3          -                      
+        missing/total bins:                                 2          3          -                      
+        % Hit:                                         33.33%        100          -                      
+        bin okay                                          100          1          -    Covered              
+        bin exokay                                          0          1          -    ZERO                 
+        bin slverr                                          0          1          -    ZERO                 
+    Cross cx_prot_region                               62.50%        100          -    Uncovered            
+        covered/total bins:                                20         32          -                      
+        missing/total bins:                                12         32          -                      
+        % Hit:                                         62.50%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <p[3],r[3]>                                 7          1          -    Covered              
+            bin <p[2],r[3]>                                 6          1          -    Covered              
+            bin <p[1],r[3]>                                 6          1          -    Covered              
+            bin <p[0],r[3]>                                 4          1          -    Covered              
+            bin <p[7],r[2]>                                 5          1          -    Covered              
+            bin <p[5],r[2]>                                 8          1          -    Covered              
+            bin <p[3],r[2]>                                 7          1          -    Covered              
+            bin <p[1],r[2]>                                 6          1          -    Covered              
+            bin <p[5],r[1]>                                 6          1          -    Covered              
+            bin <p[4],r[1]>                                 3          1          -    Covered              
+            bin <p[1],r[1]>                                 4          1          -    Covered              
+            bin <p[0],r[1]>                                 8          1          -    Covered              
+            bin <p[7],r[0]>                                 4          1          -    Covered              
+            bin <p[6],r[0]>                                 3          1          -    Covered              
+            bin <p[5],r[0]>                                 4          1          -    Covered              
+            bin <p[4],r[0]>                                 3          1          -    Covered              
+            bin <p[3],r[0]>                                 2          1          -    Covered              
+            bin <p[2],r[0]>                                 2          1          -    Covered              
+            bin <p[1],r[0]>                                 7          1          -    Covered              
+            bin <p[0],r[0]>                                 5          1          -    Covered              
+            bin <p[7],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[3]>                                 0          1          1    ZERO                 
+            bin <p[5],r[3]>                                 0          1          1    ZERO                 
+            bin <p[4],r[3]>                                 0          1          1    ZERO                 
+            bin <p[6],r[2]>                                 0          1          1    ZERO                 
+            bin <p[4],r[2]>                                 0          1          1    ZERO                 
+            bin <p[2],r[2]>                                 0          1          1    ZERO                 
+            bin <p[0],r[2]>                                 0          1          1    ZERO                 
+            bin <p[7],r[1]>                                 0          1          1    ZERO                 
+            bin <p[6],r[1]>                                 0          1          1    ZERO                 
+            bin <p[3],r[1]>                                 0          1          1    ZERO                 
+            bin <p[2],r[1]>                                 0          1          1    ZERO                 
+    Cross cx_region_allowed                            50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <r[3],allowed>                             23          1          -    Covered              
+            bin <r[2],allowed>                             26          1          -    Covered              
+            bin <r[1],allowed>                             21          1          -    Covered              
+            bin <r[0],allowed>                             30          1          -    Covered              
+            bin <*,denied>                                  0          1          4    ZERO                 
+    Cross cx_lock_resp                                 40.00%        100          -    Uncovered            
+        covered/total bins:                                 2          5          -                      
+        missing/total bins:                                 3          5          -                      
+        % Hit:                                         40.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[1],okay>                              2          1          -    Covered              
+            bin <auto[0],okay>                             98          1          -    Covered              
+            bin <*,slverr>                                  0          1          2    ZERO                 
+            bin <*,exokay>                                  0          1          1    ZERO                 
+        Illegal and Ignore Bins:
+            illegal_bin exokay_without_lock                 0                     -    ZERO                 
+    Cross cx_qos_dir                                   50.00%        100          -    Uncovered            
+        covered/total bins:                                 4          8          -                      
+        missing/total bins:                                 4          8          -                      
+        % Hit:                                         50.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <max,auto[AXI4_WRITE]>                      7          1          -    Covered              
+            bin <high,auto[AXI4_WRITE]>                    21          1          -    Covered              
+            bin <low,auto[AXI4_WRITE]>                     25          1          -    Covered              
+            bin <zero,auto[AXI4_WRITE]>                    47          1          -    Covered              
+            bin <*,auto[AXI4_READ]>                         0          1          4    ZERO                 
+    Cross cx_cache_dir                                 41.66%        100          -    Uncovered            
+        covered/total bins:                                 5         12          -                      
+        missing/total bins:                                 7         12          -                      
+        % Hit:                                         41.66%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <cacheable,auto[AXI4_WRITE]>               49          1          -    Covered              
+            bin <normal_nc_b,auto[AXI4_WRITE]>             15          1          -    Covered              
+            bin <normal_nc_nb,auto[AXI4_WRITE]>            18          1          -    Covered              
+            bin <device_b,auto[AXI4_WRITE]>                10          1          -    Covered              
+            bin <device_nb,auto[AXI4_WRITE]>                8          1          -    Covered              
+            bin <reserved,*>                                0          1          2    ZERO                 
+            bin <*,auto[AXI4_READ]>                         0          1          6    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 47.33%  COVERGROUP TYPES: 5
+
+Total Coverage By Instance (filtered view): 47.33%
+
+End time: 23:25:35 on Dec 13,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
